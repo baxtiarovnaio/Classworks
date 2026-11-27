@@ -56,3 +56,19 @@ numbers = [1, 2, 3, 4, 5]
 for a in range(len(name)):
     names[a] = names[a]**2
     print(names)
+
+# C9
+
+age = 18
+if age < 16:
+    print("Sen paswort algan ekensen")
+else:
+    print("Ele kishkene ekensen")
+
+# C10
+
+pagoda = "Quyash"
+if pagoda == "Jawin":
+    print("Uyde oynaysiz")
+else:
+    print("Ura dalada oynaymiz")
